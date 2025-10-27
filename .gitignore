@@ -1,0 +1,10 @@
+# Ignorer les fichiers de compilation
+*.o
+*.exe
+*.out
+
+# Ignorer les fichiers temporaires
+*.tmp
+
+# Ignorer un exécutable spécifique (à adapter selon ton projet)
+mon_programme
